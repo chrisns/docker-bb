@@ -3,7 +3,7 @@ on: [push]
 
 jobs:
   build:
-    uses: chrisns/.github/.github/workflows/dockerbuild.yml@eabe9befd18b22d4e42a42d7a486cfe584681c2d # main
+    uses: chrisns/.github/.github/workflows/dockerbuild.yml@b707932edbe1d9105685d2a7093bf356755c5fab # main
     with:
       platforms: linux/amd64,linux/arm/v6,linux/arm/v7,linux/arm64,linux/ppc64le,linux/s390x
     secrets:
