@@ -5,7 +5,7 @@
 # cross-compile static musl binaries for every requested TARGETPLATFORM.
 # Faster and far more reliable than emulating apt/configure/make per-arch.
 # [1] https://andrewkelley.me/post/zig-cc-powerful-drop-in-substitute-gcc-clang.html
-FROM --platform=$BUILDPLATFORM debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0 AS build
+FROM --platform=$BUILDPLATFORM debian:trixie-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747 AS build
 RUN apt-get update && apt-get install -y --no-install-recommends \
     curl xz-utils ca-certificates make binutils autotools-dev \
     && rm -rf /var/lib/apt/lists/*
